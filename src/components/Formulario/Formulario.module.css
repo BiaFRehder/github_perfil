@@ -1,0 +1,17 @@
+.form {
+    background-color: var(--corSecundaria);
+    padding: 16px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+}
+
+.input, .btn {
+    padding: 8px;
+    margin-right: 16px;
+    background-color: var(--corPrincipal);
+}
+
+.btn:hover {
+    cursor: pointer;
+}
